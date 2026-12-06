@@ -1,0 +1,157 @@
+{
+  "app_name": "VLG Cafe",
+  "personality": "4 Tactile / Playful LIGHT blended with 5 Brutalist Mobile (Retro 90s Pixel Arcade + Warm Vintage Menu Paper)",
+  "personality_one_liner": "Warm aged parchment and cream tones fused with chunky 8-bit pixel frames and arcade typography for an unforgettable retro diner experience.",
+  "color": {
+    "surface": "#FDFBF7",
+    "onSurface": "#2C221E",
+    "surfaceSecondary": "#F5EFEB",
+    "onSurfaceSecondary": "#3D312C",
+    "surfaceTertiary": "#EAE3D9",
+    "onSurfaceTertiary": "#4A3E38",
+    "surfaceInverse": "#1A1512",
+    "onSurfaceInverse": "#FDFBF7",
+    "brand": "#C85A32",
+    "brandPrimary": "#B84218",
+    "onBrandPrimary": "#FFFDF9",
+    "brandSecondary": "#D47A55",
+    "onBrandSecondary": "#2C221E",
+    "brandTertiary": "#F2D5CB",
+    "onBrandTertiary": "#7A260C",
+    "success": "#3D7A4F",
+    "onSuccess": "#FFFFFF",
+    "warning": "#C27803",
+    "onWarning": "#FFFFFF",
+    "error": "#B82E2E",
+    "onError": "#FFFFFF",
+    "info": "#2E6BB8",
+    "onInfo": "#FFFFFF",
+    "border": "#2C221E",
+    "borderStrong": "#1A1512",
+    "divider": "#D9CEBF",
+    "muted": "#7A6E65",
+    "onBrand": "#FFFDF9"
+  },
+  "typography": {
+    "displayFontFamily": "SpaceGrotesk_700Bold",
+    "textFontFamily": "PlusJakartaSans_400Regular",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Generous comfortable diner padding with 2px solid pixel-retro borders, chunky spacing, and sticky bottom CTAs.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 0,
+    "md": 4,
+    "lg": 8,
+    "pill": 999
+  },
+  "shadow_tier": "2",
+  "navigation": "bottom_tabs",
+  "icon_set": "Ionicons",
+  "glassmorphism": {
+    "enabled": false,
+    "do's": [
+      "Use crisp 2px retro solid borders with offset pixel drop shadows",
+      "Keep high contrast aged parchment and warm coffee tones",
+      "Ensure touch targets are ≥44pt with bouncy tactile feedback"
+    ],
+    "dont's": [
+      "No blur or glassmorphism in retro arcade mode",
+      "No generic blue-purple AI palettes",
+      "No unstyled default alerts or modals"
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "none",
+      "android": "none",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "none",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "CustomerMenu",
+      "purpose": "Public QR menu catalogue with category filters, search bar, portion & custom selectors, lazy loading scroll, and bottom cart drawer.",
+      "states": {
+        "loading": "Pixel arcade loading spinner with retro message",
+        "empty": "No items match your search or category filter in this diner",
+        "error": "Failed to load diner menu. Tap to retry."
+      },
+      "layout": "Sticky pixel header with search bar and category pill filter row. Lazy-loading vertical list of menu item cards with rich imagery, prices, descriptions, customization badges, and an instant Add button. Floating sticky Cart Bar at the bottom when items are selected."
+    },
+    {
+      "name": "CartCheckout",
+      "purpose": "Review selected items, portion sizes, custom notes, enter customer name, and place order instantly without payment gateway.",
+      "states": {
+        "loading": "Submitting order to kitchen arcade terminal...",
+        "empty": "Your diner tray is empty. Add some delicious items from the menu!",
+        "error": "Unable to place order. Please check your name and try again."
+      },
+      "layout": "Aged paper guest check pad layout with itemized breakdown, portion modifiers, quantity adjustments, name input field, and a chunky pixel Place Order CTA."
+    },
+    {
+      "name": "OrderStatus",
+      "purpose": "Track active order status (Received, Preparing, Ready) in real-time with in-app completion notification and live countdown.",
+      "states": {
+        "loading": "Fetching order status...",
+        "empty": "No active orders found. Place an order from the menu!",
+        "error": "Could not fetch order status. Tap to refresh."
+      },
+      "layout": "Step-by-step retro arcade tracker card with animated pixel chef status, estimated wait time, item recap, and completion banner when marked finished by admin."
+    },
+    {
+      "name": "AdminKitchen",
+      "purpose": "Admin & Chef order queue stacked chronologically with one-tap mark-as-finished buttons to notify customers instantly.",
+      "states": {
+        "loading": "Loading kitchen queue...",
+        "empty": "No pending orders in the kitchen queue. All caught up!",
+        "error": "Failed to load admin orders. Tap to retry."
+      },
+      "layout": "Kitchen terminal dashboard with chronological order cards showing customer name, timestamp, items with portions & customizations, and a chunky green Finish Order button."
+    },
+    {
+      "name": "AdminMenuManager",
+      "purpose": "Admin tool to add and edit menu items with name, price, category, description, photo (gallery upload or paste URL), and portion size options.",
+      "states": {
+        "loading": "Loading menu management inventory...",
+        "empty": "No menu items configured yet. Add your first diner specialty!",
+        "error": "Failed to load menu items."
+      },
+      "layout": "Tabbed management interface with list of existing items, quick edit buttons, and a comprehensive form modal for adding/editing items with image preview, price inputs, and customization taggers."
+    }
+  ],
+  "images": {
+    "burger_hero": {
+      "url": "https://images.unsplash.com/photo-1788601405398-e8a4d3a6d7c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxhcnRpc2FuJTIwYnVyZ2VyJTIwcmV0cm8lMjBkaW5lciUyMGZvb2QlMjBwaG90b2dyYXBoeXxlbnwwfHx8fDE3OTY1MzcxNTd8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Artisan retro diner burger"
+    },
+    "fries_hero": {
+      "url": "https://images.unsplash.com/photo-1598679253544-2c97992403ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwyfHxjcmlzcHklMjBmcmVuY2glMjBmcmllcyUyMGRpbmVyJTIwZm9vZCUyMHBob3RvfGVufDB8fHx8MTc5NjUzNzE1N3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Crispy golden french fries"
+    },
+    "milkshake_hero": {
+      "url": "https://images.unsplash.com/photo-1678712803863-6cd22f6b9dba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHx2aW50YWdlJTIwY3JhZnQlMjBtaWxrc2hha2UlMjBkaW5lciUyMGRlc3NlcnQlMjBwaG90b3xlbnwwfHx8fDE3OTY1MzcxNTd8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Vintage craft diner milkshake"
+    }
+  },
+  "instructions_to_main_agent": "Build VLG Cafe mobile app with 5 core screens: CustomerMenu, CartCheckout, OrderStatus, AdminKitchen, and AdminMenuManager. Implement a dual retro aesthetic combining Warm Vintage Menu Paper (aged browns, creams, serif/sans typography) with 90s Pixel Arcade (chunky 2px solid borders, offset shadows, retro arcade headers). Support customer QR ordering with name only, portion size and customization selection, cart management, instant order placement, real-time status tracking with in-app completion notifications, and admin order queue management with mark-as-finished. Also include admin menu CRUD with image upload (gallery + URL paste) and customizable portions. Ensure lazy loading for menu items and buttery smooth retro animations."
+}
