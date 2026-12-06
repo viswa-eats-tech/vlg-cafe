@@ -65,6 +65,14 @@ redeploys.
   Set `EXPO_PUBLIC_BACKEND_URL` to the backend's public origin (without an
   `/api` suffix) before building.
 
+## Scheduled backend check
+
+The GitHub Actions workflow checks `/api/menu` daily at 09:00 India time and
+can also be run manually. Add a repository variable named `BACKEND_URL` with
+the backend's HTTPS origin (without `/api`). This check can wake a sleeping
+free service once a day, but it does not prevent the service from spinning
+down between checks.
+
 Never commit `.env` files or put backend credentials in frontend environment
 variables. The repository includes `.env.example` files with local defaults
 and empty secret fields.
