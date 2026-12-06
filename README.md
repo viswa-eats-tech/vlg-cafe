@@ -12,8 +12,8 @@ availability, and incoming orders.
 
 ## Run locally
 
-You will need Node.js, Yarn, Python, and a running MongoDB instance (local or
-MongoDB Atlas).
+You will need Node.js, Yarn, Python 3.12, and a running MongoDB instance (local
+or MongoDB Atlas).
 
 1. Configure the backend:
 
